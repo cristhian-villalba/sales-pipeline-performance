@@ -14,16 +14,6 @@ La herramienta permite a los directores comerciales y ejecutivos analizar la sal
 * **Métricas Avanzadas en DAX:** Creación de indicadores dinámicos de velocidad de ventas, valor promedio del ticket (*Average Deal Size*) y pipeline ponderado (*Weighted Pipeline Value*).
 * **Control de Objetivos y Cuotas:** Implementación de métricas de cumplimiento de cuota comercial (*Quota Attainment*) para auditar el desempeño de los agentes en tiempo real.
 
----
-
-## 🛠️ Stack Tecnológico Utilizado
-
-| Área | Tecnología / Herramienta | Aplicación en el Proyecto |
-| :--- | :--- | :--- |
-| **Orígenes de Datos** | CRM (Salesforce / HubSpot) / Excel | Exportación y estructuración de registros de oportunidades, historial de estados y transacciones comerciales. |
-| **Ingeniería de Datos (ETL)** | Power Query | Limpieza de datos, gestión de fechas de cierre, categorización de estados de oportunidad y unificación de dimensiones. |
-| **Modelado de Datos** | Power BI (Star Schema) | Construcción de un esquema relacional conectando la tabla de hechos de oportunidades con dimensiones de comerciales, productos y calendario. |
-| **Visualización & BI** | Power BI Desktop & DAX | Diseño de dashboard ejecutivo con embudos de conversión, tarjetas KPI dinámicas y análisis de dispersión por representante. |
 
 ---
 
@@ -35,3 +25,14 @@ La herramienta permite a los directores comerciales y ejecutivos analizar la sal
 > 📥 **Acceso al proyecto completo (.pbix):**  
 > Puedes descargar el archivo ejecutable de Power BI para explorar el modelo de datos y las medidas DAX directamente desde el siguiente enlace:  
 > 🔗 **[Descargar archivo .pbix (Descarga Directa)](https://drive.google.com/uc?export=download&id=1WFta20plsEa__tPwKgN6Uhxi_wFw0bWc)**
+>
+> ---
+
+## 🛠️ Stack Tecnológico Utilizado
+
+| Área | Tecnología / Herramienta | Aplicación en el Proyecto |
+| :--- | :--- | :--- |
+| **Orígenes de Datos** | CRM (Salesforce / HubSpot) / Excel | Exportación y estructuración de registros de oportunidades, historial de estados y transacciones comerciales. |
+| **Ingeniería de Datos (ETL)** | Power Query | Limpieza de datos, gestión de fechas de cierre, categorización de estados de oportunidad y unificación de dimensiones. |
+| **Modelado de Datos** | Power BI (Star Schema) | Construcción de un esquema relacional conectando la tabla de hechos de oportunidades con dimensiones de comerciales, productos y calendario. |
+| **Visualización & BI** | Power BI Desktop & DAX | Diseño de dashboard ejecutivo con embudos de conversión, tarjetas KPI dinámicas y análisis de dispersión por representante. |
