@@ -27,15 +27,11 @@ La herramienta permite a los directores comerciales y ejecutivos analizar la sal
 
 ---
 
-## 📂 Archivos del Repositorio
+## 🎬 Vista Previa e Interactividad
 
-* `Sales_Pipeline_Performance.pbix`: Archivo ejecutable de Power BI con el modelo relacional, las medidas DAX y el reporte interactivo.
-* `dataset_sales_pipeline.xlsx`: Conjunto de datos de prueba con registros anonimizados de oportunidades comerciales, fechas y métricas de cierre.
+<img width="2032" height="1080" alt="0814(2)" src="https://github.com/user-attachments/assets/bee4f276-3799-4015-a78d-d0cfe8787e33" />
 
----
 
-## 🚀 Cómo Replicar este Proyecto
-
-1. **Clonar el repositorio:**
-   ```bash
-   git clone [https://github.com/cristhian-villalba/sales-pipeline-performance.git](https://github.com/cristhian-villalba/sales-pipeline-performance.git)
+> 📥 **Acceso al proyecto completo (.pbix):**  
+> Puedes descargar el archivo ejecutable de Power BI para explorar el modelo de datos y las medidas DAX directamente desde el siguiente enlace:  
+> 🔗 **[Descargar archivo .pbix (Descarga Directa)](https://drive.google.com/uc?export=download&id=1WFta20plsEa__tPwKgN6Uhxi_wFw0bWc)**
